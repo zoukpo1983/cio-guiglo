@@ -1,6 +1,6 @@
 {
-  "name": "CIO Guiglo",
-  "short_name": "CIO Guiglo",
+  "name": "Mon emploi du temps",
+  "short_name": "Mon emploi du temps",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#ffffff",
